@@ -119,8 +119,8 @@ async def analyze(
     return {
         "status": "success",
         "fs": fs,
-        "raw_signal": raw_signal.tolist(),
-        "filtered_signal": np.asarray(result["filtered_signal"]).tolist(),
+        "raw_signal": result["raw_signal"],
+        "filtered_signal": result["filtered_signal"],
         "calculated_features": result["calculated_features"],
         "detected_events": result["detected_events"],
     }
